@@ -1,0 +1,13 @@
+package co.my.ed.space.application.query.access;
+
+public enum AccessDenialReason {
+    NOT_ENROLLED,
+    COURSE_NOT_STARTED,
+    COURSE_NOT_FOUND,
+    LESSON_NOT_AVAILABLE_YET,
+    LESSON_NOT_FOUND,
+    HOMEWORK_NOT_FOUND,
+    HOMEWORK_NOT_AVAILABLE_YET,
+    PREP_MATERIAL_NOT_FOUND,
+    PREP_MATERIAL_NOT_AVAILABLE_YET
+}
